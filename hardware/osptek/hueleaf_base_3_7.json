@@ -1,0 +1,22 @@
+{
+  "tesserae_compat": "1.x",
+  "id": "hueleaf_base_3_7",
+  "name": "HueLeaf Base 3.7\" Spectra 6",
+  "vendor": "OSPTEK",
+  "url": "https://github.com/zumlin/tesserae-device-firmware",
+  "icon": "device-tablet",
+  "description": "3.7\" 6-colour Spectra 6 (JD7601, ESP32-C5) e-paper display, 720x480 landscape-native, driven by 4-bpp esp32_bin frames.",
+  "protocol": "esp32_client",
+  "panel": {
+    "w": 720,
+    "h": 480,
+    "orientation": "landscape",
+    "name": "HueLeaf Base 3.7\" Spectra 6",
+    "gamut": "spectra_6",
+    "native_w": 720,
+    "native_h": 480
+  },
+  "refresh_floor_s": 60,
+  "image_format": "bin",
+  "notes_md": "Community port of [tesserae-device-firmware](https://github.com/zumlin/tesserae-device-firmware) for the OSPTEK HueLeaf Base (ESP32-C5, JD7601 720x480 native scan order, AXP2101 PMIC)."
+}
